@@ -1,0 +1,36 @@
+/* *{
+    color: blue;
+} */
+
+
+header{
+    background-color: antiquewhite;
+}
+section.my-articles{
+    background-color: aqua;
+}
+
+header p{
+    color: red;
+}
+
+li a{
+    color: rebeccapurple
+    
+}
+
+/* section.my-articles h2{
+    color: green;
+} */
+
+section.my-articles > h2{
+    color: green;
+}
+
+h2+P{
+    color: orangered;
+}
+
+ul+p{
+    color: green;
+}

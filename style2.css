@@ -1,0 +1,48 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.text-red{
+    color: chartreuse;
+}
+.text-green{
+    color:bisque
+}
+.bg-dark{
+    background-color:brown
+
+}
+.ggwp{
+    color: blueviolet;
+} 
+.gg{
+    color: aqua;
+}
+.the{
+    background-color: black;
+}
+.as{
+    color: bisque;
+}
+.asd{
+    background-color: blue;
+}
+span{
+    color:black
+}
+.ds{
+    color: blue;
+}
+h1{
+    font-size: 50px;
+    text-decoration: underline  gray;
+    letter-spacing: 3px;
+
+}
+p{
+    font-size: 20px;
+    line-height: 30px;
+    word-spacing: 8px;
+    letter-spacing: 2px;
+
+}

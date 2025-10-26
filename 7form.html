@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Html Form</title>
+</head>
+<body>
+    <h1>HTML FORMS</h1>
+    <form action="thankyou.html" method='post'>
+       
+        <label for="username"> username :</label>
+             <input type="text" id="username" placeholder="username" required>
+
+              <br><br>
+              <label for="password">password :</label>
+              <input type="password" id="password" placeholder="password" required> <br> <br>
+
+              <label for="emale">Emale :</label>
+              <input type="email" name="" id="emale" placeholder="Email" required><br> 
+              <p>select your Gender</p>
+            
+              <label for="male">male</label>
+              <input type="radio" name="Gender" id="male" value="male"><br>
+             
+              <label for="female">female</label>
+              <input type="radio" name="Gender" id="female" value="female"><br>
+              
+              <label for="others">others</label>
+              <input type="radio" name="Gender" id="others" value="others"><br><br>
+
+              <label for="age-group">select your age group:</label>
+              <select name="" id="age-group">
+                <option value="10-20">10-20</option>
+                <option value="21-30">21-30</option>
+                <option value="31-40">31-40</option>
+                <option value="41-50">41-50</option>
+                <option value="51+">51+</option>
+                
+              </select><br>
+              <br>
+              <label for="country">country</label>
+              <select name="" id="country">
+
+                <option value="nepal">nepal</option>
+                <option value="india">india</option>
+                <option value="usa">usa</option>
+                <option value="aus">asu</option>
+
+              </select>
+              
+              <p>write about yourself below :</p>
+   <textarea name="" id="" cols="30" rows="10" placeholder="type here"></textarea>
+   <br>
+   pickcolor: <input type="file" name="" id=""><br><br>
+   <input type="submit" value="sign in ">
+    </form>
+</body>
+</html>
